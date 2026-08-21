@@ -19,6 +19,8 @@ In addition to my research, I am a research intern at [ERA Environmental Softwar
 
 ## Publications {#publications}
 
+Yujia Luo, **Haonan Zhang**, Jiasi Shen, Zishuo Ding, Weiyi Shang. TeleGen: Improving LLM-Based Web Application Generation via Runtime Telemetry. The 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP 2026 Findings). Accepted.
+
 Youshuai Tan, Zhanwei Zhang, **Haonan Zhang**, Lianyu Zheng, Zishuo Ding, Jinfu Chen, Weiyi Shang. Mathematically-Guided Detection of Floating-Point Errors. The 35th ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA 2026). Accepted.
 
 **Haonan Zhang**, Kundi Yao, Zishuo Ding, Lizhi Liao, and Weiyi Shang. Who's to Blame? Rethinking the Brittleness of Automated Web GUI Testing from a Pragmatic Perspective. The 40th IEEE/ACM International Conference on Automated Software Engineering (ASE 2025). [LINK](https://ieeexplore.ieee.org/document/11334505)
