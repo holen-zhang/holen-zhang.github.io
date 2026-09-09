@@ -43,6 +43,9 @@ Julian Harty[^equal], **Haonan Zhang**[^equal], Lili Wei, Luca Pascarella, Maur√
 ## Service {#service}
 
 ### Program Committee
+- [SANER 2027 (Research)](https://conf.researchr.org/track/saner-2027/saner-2027-papers)
+- [MSR 2027 (Technical Papers)](https://2027.msrconf.org/track/msr-2027-technical-papers)
+- [CASCON 2026 (Posters)](https://conf.researchr.org/track/cascon-2026/casconposters2026)
 - [ASE 2026 (Tools and Datasets)](https://conf.researchr.org/committee/ase-2026/ase-2026-tools-and-data-sets-program-committee)
 - [FSE 2026 (Industry)](https://conf.researchr.org/committee/fse-2026/fse-2026-industry-papers-program-committee)
 - [FSE 2026 (Ideas, Visions and Reflections)](https://conf.researchr.org/committee/fse-2026/fse-2026-ideas-visions-and-reflections-program-committee)
@@ -51,9 +54,10 @@ Julian Harty[^equal], **Haonan Zhang**[^equal], Lili Wei, Luca Pascarella, Maur√
 ### Journal Reviewer
 - TOSEM, IST
 
-### Student Volunteer
-- ICSE 2025
-- FSE 2026
+### Organizer
+- CSER 2026 Fall, Web Chair
+- FSE 2026, Student Volunteer
+- ICSE 2025, Student Volunteer
 
 
 ## Teaching {#teaching}
