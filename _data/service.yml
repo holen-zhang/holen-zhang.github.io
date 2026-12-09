@@ -1,0 +1,48 @@
+# url is optional: entries without one are shown as plain text.
+program_committee:
+  - name: ICSME 2027
+    track: Research Track
+  - name: ISSRE 2027
+    track: Research Track
+  - name: ICSE 2027
+    track: Tool Demonstration and Data Showcase Track
+  - name: ICSE 2027
+    track: New Ideas and Emerging Results Track
+  - name: ICST 2027
+    track: Industry Track
+  - name: AIPerf 2027
+    track: "Workshop on AI for Software Performance and Performance Engineering for AI Systems (co-located with ICSE 2027)"
+  - name: MSR 2027
+    track: Technical Papers
+    url: "https://2027.msrconf.org/track/msr-2027-technical-papers"
+  - name: SANER 2027
+    track: Research
+    url: "https://conf.researchr.org/track/saner-2027/saner-2027-papers"
+  - name: SANER 2027
+    track: RENE Track
+  - name: CASCON 2026
+    track: Posters
+    url: "https://conf.researchr.org/track/cascon-2026/casconposters2026"
+  - name: ASE 2026
+    track: Tools and Datasets
+    url: "https://conf.researchr.org/committee/ase-2026/ase-2026-tools-and-data-sets-program-committee"
+  - name: FSE 2026
+    track: Industry
+    url: "https://conf.researchr.org/committee/fse-2026/fse-2026-industry-papers-program-committee"
+  - name: FSE 2026
+    track: Ideas, Visions and Reflections
+    url: "https://conf.researchr.org/committee/fse-2026/fse-2026-ideas-visions-and-reflections-program-committee"
+  - name: ISSRE 2025
+    track: Artifact Evaluation
+    url: "https://issre.github.io/2025/committee_artifact-evaluation-PC.html"
+
+# "Reviewing and organizing" card
+other:
+  - name: Journal reviewer
+    detail: TOSEM, IST
+  - name: CSER 2026 Fall
+    detail: Web Chair
+  - name: FSE 2026
+    detail: Student Volunteer
+  - name: ICSE 2025
+    detail: Student Volunteer

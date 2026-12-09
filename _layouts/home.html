@@ -1,0 +1,138 @@
+{%- assign p = site.data.profile -%}
+{%- assign bold_name = '<strong>' | append: p.name | append: '</strong>' -%}
+<!doctype html>
+<html lang="{{ site.locale | default: 'en' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ p.name }}</title>
+  <meta name="description" content="{{ site.description }}">
+  <link rel="canonical" href="{{ site.url }}{{ page.url }}">
+  <meta property="og:title" content="{{ p.name }}">
+  <meta property="og:description" content="{{ site.description }}">
+  <meta property="og:image" content="{{ site.url }}{{ p.photo }}">
+  <link rel="icon" href="{{ p.photo | relative_url }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+  <style>.hero{background-image:url('{{ p.hero.image | relative_url }}')}</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero__shade">
+    <div class="hero__inner">
+      <div class="topbar">
+        <a href="#about" class="topbar__name">{{ p.name }}</a>
+        <nav class="topbar__nav" aria-label="Sections">
+          <a href="#publications">Publications</a>
+          <a href="#service">Service</a>
+          <a href="#teaching">Teaching</a>
+          <a href="#awards">Awards</a>
+        </nav>
+      </div>
+      <div class="intro">
+        <img class="intro__photo" src="{{ p.photo | relative_url }}" alt="Portrait of {{ p.name }}">
+        <div class="intro__text">
+          <h1 class="intro__name">{{ p.name }}</h1>
+          <p class="intro__title">{{ p.title }}</p>
+          <div class="pills">
+            {%- for l in p.links %}
+            <a class="pill" href="{{ l.url }}">{% include icon.html name=l.icon %}{{ l.label }}</a>
+            {%- endfor %}
+          </div>
+        </div>
+      </div>
+      <p class="hero__caption">{{ p.hero.caption }}</p>
+    </div>
+  </div>
+</header>
+
+<main class="page">
+
+  <section class="about" id="about">
+    <div class="about__main">
+      <h2 class="section-title">About me</h2>
+      <div class="prose">{{ content }}</div>
+    </div>
+    <aside class="side-card">
+      <span class="side-card__label">Research interests</span>
+      <div class="chips">
+        {%- for i in p.research_interests %}<span class="chip">{{ i }}</span>{% endfor -%}
+      </div>
+      <span class="side-card__label side-card__label--gap">Contact</span>
+      <span class="side-card__email">{% include icon.html name="mail" %}{{ p.email }}</span>
+    </aside>
+  </section>
+
+  <section>
+    <h2 class="section-title" id="publications">Publications</h2>
+    <div class="pubs">
+      {%- for pub in site.data.publications %}
+      <article class="card pub">
+        <div class="pub__meta"><span class="badge">{{ pub.short }}</span>{% if pub.note %}<span class="pub__note">{{ pub.note }}</span>{% endif %}</div>
+        <h3 class="pub__title">{{ pub.title }}</h3>
+        <p class="pub__authors">{{ pub.authors | replace: p.name, bold_name }}</p>
+        <p class="pub__venue">{{ pub.venue }}</p>
+        {%- if pub.url %}
+        <a class="btn" href="{{ pub.url }}">Read paper{% include icon.html name="ext" px=14 %}</a>
+        {%- endif %}
+      </article>
+      {%- endfor %}
+    </div>
+    <p class="footnote">* Equal contribution.</p>
+  </section>
+
+  <section>
+    <h2 class="section-title" id="service">Service</h2>
+    <div class="grid">
+      <div class="card box">
+        <h3 class="box__title">Program Committee</h3>
+        <ul class="box__list">
+          {%- for s in site.data.service.program_committee %}
+          <li><span class="box__main">{% if s.url %}<a href="{{ s.url }}">{{ s.name }}</a>{% else %}{{ s.name }}{% endif %}</span><span class="box__sub">{{ s.track }}</span></li>
+          {%- endfor %}
+        </ul>
+      </div>
+      <div class="card box">
+        <h3 class="box__title">Reviewing and organizing</h3>
+        <ul class="box__list">
+          {%- for s in site.data.service.other %}
+          <li><span class="box__main">{{ s.name }}</span><span class="box__sub">{{ s.detail }}</span></li>
+          {%- endfor %}
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="grid">
+    <div>
+      <h2 class="section-title" id="teaching">Teaching</h2>
+      <div class="card box">
+        <h3 class="box__title">{{ site.data.teaching.heading }}</h3>
+        <ul class="box__list">
+          {%- for c in site.data.teaching.courses %}
+          <li><span class="box__main">{{ c.code }}</span><span class="box__sub">{{ c.name }} · {{ c.term }}</span></li>
+          {%- endfor %}
+        </ul>
+      </div>
+    </div>
+    <div>
+      <h2 class="section-title" id="awards">Awards</h2>
+      <div class="card box">
+        <h3 class="box__title">Honours and grants</h3>
+        <ul class="box__list">
+          {%- for a in site.data.awards %}
+          <li><span class="box__main">{{ a.name }}</span><span class="box__sub">{{ a.from }} · {{ a.year }}</span></li>
+          {%- endfor %}
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">&copy; {{ site.time | date: '%Y' }} {{ p.name }}</footer>
+</main>
+
+</body>
+</html>

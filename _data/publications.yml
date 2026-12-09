@@ -1,0 +1,73 @@
+# Newest first. Your name is bolded automatically.
+# short: the badge text. note: optional small text after the badge.
+# url: optional; adds a "Read paper" button. Add "*" after a name for equal contribution.
+
+- short: SANER 2027
+  note: "Industry track · Accepted"
+  authors: "Haonan Zhang, Kundi Yao, Lizhi Liao, Yiming Tang, Weiyi Shang, Nidhi Narula, Catalin Sporea, Andrei Toma, Sarah Sajedi"
+  title: "Adopting Web GUI Test Automation with a Manual Testing Team: An Industrial Experience Report"
+  venue: "The 34th IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER 2027), Industry track"
+
+- short: SANER 2027
+  note: "Agentic-AI4SE track · Accepted"
+  authors: "Minzhen Zhang, Yirui Gong, Haonan Zhang, Changhe Zhao, Lizhi Liao"
+  title: "New Systems, Familiar Problems? An Empirical Study of Performance Bugs in AI Agent Systems"
+  venue: "The 34th IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER 2027), Agentic-AI4SE track"
+
+- short: EMNLP 2026
+  note: "Findings"
+  authors: "Yujia Luo, Haonan Zhang, Jiasi Shen, Zishuo Ding, Weiyi Shang"
+  title: "TeleGen: Improving LLM-Based Web Application Generation via Runtime Telemetry"
+  venue: "The 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP 2026 Findings)"
+  url: "https://aclanthology.org/2026.findings-emnlp.1860.pdf"
+
+- short: ISSTA 2026
+  authors: "Youshuai Tan, Zhanwei Zhang, Haonan Zhang, Lianyu Zheng, Zishuo Ding, Jinfu Chen, Weiyi Shang"
+  title: "Mathematically-Guided Detection of Floating-Point Errors"
+  venue: "The 35th ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA 2026)"
+  url: "https://dl.acm.org/doi/10.1145/3832291"
+
+- short: ASE 2025
+  authors: "Haonan Zhang, Kundi Yao, Zishuo Ding, Lizhi Liao, Weiyi Shang"
+  title: "Who's to Blame? Rethinking the Brittleness of Automated Web GUI Testing from a Pragmatic Perspective"
+  venue: "The 40th IEEE/ACM International Conference on Automated Software Engineering (ASE 2025)"
+  url: "https://ieeexplore.ieee.org/document/11334505"
+
+- short: QRS 2025
+  authors: "An Chen, Kundi Yao, Haonan Zhang, Yiming Tang, Weiyi Shang"
+  title: "An Empirical Study of Logging Practice in CUDA-based Deep Learning Systems"
+  venue: "The 25th IEEE International Conference on Software Quality, Reliability, and Security (QRS 2025)"
+  url: "https://ieeexplore.ieee.org/document/11173505"
+
+- short: QRS 2025
+  authors: "Hanying Shao, Zishuo Ding, Kundi Yao, Haonan Zhang, Weiyi Shang"
+  title: "Improving QA System Testing Efficiency Through White-Box Test Prioritization"
+  venue: "The 25th IEEE International Conference on Software Quality, Reliability, and Security (QRS 2025)"
+  url: "https://ieeexplore.ieee.org/document/11173507"
+
+- short: ISSTA 2025
+  note: "Companion"
+  authors: "Haonan Zhang"
+  title: "On the Brittleness of Legacy Web UI Testing: A Pragmatic Perspective"
+  venue: "The 34th ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA 2025), ISSTA Companion"
+  url: "https://dl.acm.org/doi/abs/10.1145/3713081.3731742"
+
+- short: ASE 2024
+  note: "Industry track"
+  authors: "Haonan Zhang, Lizhi Liao, Zishuo Ding, Weiyi Shang, Nidhi Narula, Catalin Sporea, Andrei Toma, Sarah Sajedi"
+  title: "Towards a Robust Waiting Strategy for Web GUI Testing for an Industrial Software System"
+  venue: "The 39th IEEE/ACM International Conference on Automated Software Engineering (ASE 2024), Industry track"
+  url: "https://dl.acm.org/doi/abs/10.1145/3691620.3695269"
+
+- short: EMSE 2022
+  note: "Journal"
+  authors: "Haonan Zhang, Yiming Tang, Maxime Lamothe, Heng Li, Weiyi Shang"
+  title: "Studying Logging Practice in Test Code"
+  venue: "Empirical Software Engineering (EMSE 2022)"
+  url: "https://link.springer.com/article/10.1007/s10664-022-10139-0"
+
+- short: MOBILESoft 2021
+  authors: "Julian Harty*, Haonan Zhang*, Lili Wei, Luca Pascarella, Maurício Aniche, Weiyi Shang"
+  title: "Logging Practices with Mobile Analytics: An Empirical Study on Firebase"
+  venue: "The 8th IEEE/ACM International Conference on Mobile Software Engineering and Systems (MOBILESoft 2021)"
+  url: "https://ieeexplore.ieee.org/abstract/document/9460930"
