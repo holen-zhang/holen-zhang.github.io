@@ -1,0 +1,27 @@
+# Shown in the header photo and the "About me" side card.
+name: Haonan Zhang
+title: "PhD Candidate in Software Engineering · University of Waterloo"
+email: "haonan.zhang [at] uwaterloo [dot] ca"
+photo: /assets/images/profile.jpeg
+hero:
+  image: /assets/images/hero.jpeg
+  caption: "Mont Tremblant National Park, Quebec"
+
+research_interests:
+  - Software Testing
+  - GUI Testing
+  - Software Logging
+  - Software Performance
+  - Agentic AI
+
+# icon: one of scholar, github, linkedin (see _includes/icon.html)
+links:
+  - label: Google Scholar
+    icon: scholar
+    url: "https://scholar.google.com/citations?authuser=1&user=JLFoe7AAAAAJ"
+  - label: GitHub
+    icon: github
+    url: "https://github.com/holen-zhang"
+  - label: LinkedIn
+    icon: linkedin
+    url: "https://www.linkedin.com/in/haonan-zhang-1186061b9/"

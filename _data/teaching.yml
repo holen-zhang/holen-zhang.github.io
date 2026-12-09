@@ -1,0 +1,11 @@
+heading: "Teaching assistant, University of Waterloo"
+courses:
+  - code: CS 447 / CS 647 / ECE 453
+    name: Software Testing, Quality Assurance, and Maintenance
+    term: Winter 2026
+  - code: SE 464
+    name: Software Architecture and Design
+    term: Fall 2024
+  - code: SE 465
+    name: Software Testing and Quality Assurance
+    term: Winter 2024
